@@ -1,0 +1,14 @@
+C:\Users\asus\source\repos\testproject\bin\Debug\net8.0\testproject.exe
+C:\Users\asus\source\repos\testproject\bin\Debug\net8.0\testproject.deps.json
+C:\Users\asus\source\repos\testproject\bin\Debug\net8.0\testproject.runtimeconfig.json
+C:\Users\asus\source\repos\testproject\bin\Debug\net8.0\testproject.dll
+C:\Users\asus\source\repos\testproject\bin\Debug\net8.0\testproject.pdb
+C:\Users\asus\source\repos\testproject\obj\Debug\net8.0\testproject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asus\source\repos\testproject\obj\Debug\net8.0\testproject.AssemblyInfoInputs.cache
+C:\Users\asus\source\repos\testproject\obj\Debug\net8.0\testproject.AssemblyInfo.cs
+C:\Users\asus\source\repos\testproject\obj\Debug\net8.0\testproject.csproj.CoreCompileInputs.cache
+C:\Users\asus\source\repos\testproject\obj\Debug\net8.0\testproject.dll
+C:\Users\asus\source\repos\testproject\obj\Debug\net8.0\refint\testproject.dll
+C:\Users\asus\source\repos\testproject\obj\Debug\net8.0\testproject.pdb
+C:\Users\asus\source\repos\testproject\obj\Debug\net8.0\testproject.genruntimeconfig.cache
+C:\Users\asus\source\repos\testproject\obj\Debug\net8.0\ref\testproject.dll
